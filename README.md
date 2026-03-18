@@ -17,7 +17,8 @@ Resource = ( kaggle Py Course | Sheryians Coding School [Yt link -https://youtu.
 Resource = (YT- Apna collage | claude ai ) 
 
 - SQL :
-Resource = (Sheryians Coding School + Mode Analytics)
+Resource = (Sheryians Coding School : https://youtu.be/p1epCuYb5OQ?si=8W6eFT7ekLZK-yS9
+ + Mode Analytics : https://www.thoughtspot.com/sql-tutorial/introduction-to-sql )
 
 * Phase 2 coming soon — Data Engineering 🚀*
 * Updated regularly as I learn new things 💪*
